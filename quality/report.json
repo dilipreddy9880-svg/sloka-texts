@@ -1,0 +1,439 @@
+{
+  "ramayanaRegions": {
+    "train": 16000,
+    "dev": 1000,
+    "test": 2000
+  },
+  "ramayana": {
+    "itihasaLinesMatched": 14856,
+    "kandas": [
+      {
+        "kanda": 1,
+        "title": "Bala Kanda",
+        "sargas": 77,
+        "verses": 2265,
+        "withEnglish": 1414
+      },
+      {
+        "kanda": 2,
+        "title": "Ayodhya Kanda",
+        "sargas": 119,
+        "verses": 4307,
+        "withEnglish": 2985
+      },
+      {
+        "kanda": 3,
+        "title": "Aranya Kanda",
+        "sargas": 75,
+        "verses": 2447,
+        "withEnglish": 1520
+      },
+      {
+        "kanda": 4,
+        "title": "Kishkindha Kanda",
+        "sargas": 67,
+        "verses": 2461,
+        "withEnglish": 1547
+      },
+      {
+        "kanda": 5,
+        "title": "Sundara Kanda",
+        "sargas": 68,
+        "verses": 2810,
+        "withEnglish": 1643
+      },
+      {
+        "kanda": 6,
+        "title": "Yuddha Kanda",
+        "sargas": 131,
+        "verses": 5839,
+        "withEnglish": 3743
+      },
+      {
+        "kanda": 7,
+        "title": "Uttara Kanda",
+        "sargas": 111,
+        "verses": 3463,
+        "withEnglish": 2004
+      }
+    ],
+    "verses": 23592,
+    "withEnglish": 14856
+  },
+  "mahabharata": {
+    "sections": 2107,
+    "words": 2543572,
+    "parvas": [
+      {
+        "parva": 1,
+        "title": "Adi Parva",
+        "sections": 235,
+        "lastNumber": 236,
+        "missingNumbers": [
+          177
+        ],
+        "inOrder": true,
+        "words": 228274,
+        "shortSections": []
+      },
+      {
+        "parva": 2,
+        "title": "Sabha Parva",
+        "sections": 79,
+        "lastNumber": 80,
+        "missingNumbers": [
+          67
+        ],
+        "inOrder": true,
+        "words": 74356,
+        "shortSections": []
+      },
+      {
+        "parva": 3,
+        "title": "Vana Parva",
+        "sections": 313,
+        "lastNumber": 313,
+        "missingNumbers": [],
+        "inOrder": true,
+        "words": 325903,
+        "shortSections": []
+      },
+      {
+        "parva": 4,
+        "title": "Virata Parva",
+        "sections": 72,
+        "lastNumber": 72,
+        "missingNumbers": [],
+        "inOrder": true,
+        "words": 62770,
+        "shortSections": []
+      },
+      {
+        "parva": 5,
+        "title": "Udyoga Parva",
+        "sections": 199,
+        "lastNumber": 199,
+        "missingNumbers": [],
+        "inOrder": true,
+        "words": 189801,
+        "shortSections": []
+      },
+      {
+        "parva": 6,
+        "title": "Bhishma Parva",
+        "sections": 124,
+        "lastNumber": 124,
+        "missingNumbers": [],
+        "inOrder": true,
+        "words": 161296,
+        "shortSections": []
+      },
+      {
+        "parva": 7,
+        "title": "Drona Parva",
+        "sections": 200,
+        "lastNumber": 203,
+        "missingNumbers": [
+          54,
+          55,
+          189
+        ],
+        "inOrder": true,
+        "words": 251299,
+        "shortSections": []
+      },
+      {
+        "parva": 8,
+        "title": "Karna Parva",
+        "sections": 96,
+        "lastNumber": 96,
+        "missingNumbers": [],
+        "inOrder": true,
+        "words": 138176,
+        "shortSections": []
+      },
+      {
+        "parva": 9,
+        "title": "Shalya Parva",
+        "sections": 65,
+        "lastNumber": 65,
+        "missingNumbers": [],
+        "inOrder": true,
+        "words": 91528,
+        "shortSections": []
+      },
+      {
+        "parva": 10,
+        "title": "Sauptika Parva",
+        "sections": 18,
+        "lastNumber": 18,
+        "missingNumbers": [],
+        "inOrder": true,
+        "words": 21342,
+        "shortSections": []
+      },
+      {
+        "parva": 11,
+        "title": "Stri Parva",
+        "sections": 27,
+        "lastNumber": 27,
+        "missingNumbers": [],
+        "inOrder": true,
+        "words": 21824,
+        "shortSections": []
+      },
+      {
+        "parva": 12,
+        "title": "Shanti Parva",
+        "sections": 363,
+        "lastNumber": 365,
+        "missingNumbers": [
+          364
+        ],
+        "inOrder": true,
+        "words": 535902,
+        "shortSections": []
+      },
+      {
+        "parva": 13,
+        "title": "Anushasana Parva",
+        "sections": 168,
+        "lastNumber": 168,
+        "missingNumbers": [],
+        "inOrder": true,
+        "words": 299477,
+        "shortSections": []
+      },
+      {
+        "parva": 14,
+        "title": "Ashvamedhika Parva",
+        "sections": 92,
+        "lastNumber": 92,
+        "missingNumbers": [],
+        "inOrder": true,
+        "words": 89165,
+        "shortSections": []
+      },
+      {
+        "parva": 15,
+        "title": "Ashramavasika Parva",
+        "sections": 39,
+        "lastNumber": 39,
+        "missingNumbers": [],
+        "inOrder": true,
+        "words": 32648,
+        "shortSections": []
+      },
+      {
+        "parva": 16,
+        "title": "Mausala Parva",
+        "sections": 8,
+        "lastNumber": 8,
+        "missingNumbers": [],
+        "inOrder": true,
+        "words": 8084,
+        "shortSections": []
+      },
+      {
+        "parva": 17,
+        "title": "Mahaprasthanika Parva",
+        "sections": 3,
+        "lastNumber": 3,
+        "missingNumbers": [],
+        "inOrder": true,
+        "words": 3069,
+        "shortSections": []
+      },
+      {
+        "parva": 18,
+        "title": "Svargarohana Parva",
+        "sections": 6,
+        "lastNumber": 6,
+        "missingNumbers": [],
+        "inOrder": true,
+        "words": 8658,
+        "shortSections": []
+      }
+    ]
+  },
+  "mahabharataSanskrit": {
+    "adhyayas": 2311,
+    "verses": 95152,
+    "parvas": [
+      {
+        "parva": 1,
+        "adhyayas": 260,
+        "verses": 10679,
+        "emptyAdhyayas": [],
+        "missingNumbers": [],
+        "sectionsLinked": 228,
+        "sections": 235
+      },
+      {
+        "parva": 2,
+        "adhyayas": 103,
+        "verses": 4277,
+        "emptyAdhyayas": [],
+        "missingNumbers": [],
+        "sectionsLinked": 75,
+        "sections": 79
+      },
+      {
+        "parva": 3,
+        "adhyayas": 315,
+        "verses": 12132,
+        "emptyAdhyayas": [
+          202
+        ],
+        "missingNumbers": [],
+        "sectionsLinked": 307,
+        "sections": 313
+      },
+      {
+        "parva": 4,
+        "adhyayas": 78,
+        "verses": 3496,
+        "emptyAdhyayas": [],
+        "missingNumbers": [],
+        "sectionsLinked": 69,
+        "sections": 72
+      },
+      {
+        "parva": 5,
+        "adhyayas": 196,
+        "verses": 6688,
+        "emptyAdhyayas": [
+          116
+        ],
+        "missingNumbers": [],
+        "sectionsLinked": 195,
+        "sections": 199
+      },
+      {
+        "parva": 6,
+        "adhyayas": 122,
+        "verses": 5915,
+        "emptyAdhyayas": [],
+        "missingNumbers": [],
+        "sectionsLinked": 122,
+        "sections": 124
+      },
+      {
+        "parva": 7,
+        "adhyayas": 203,
+        "verses": 9924,
+        "emptyAdhyayas": [],
+        "missingNumbers": [],
+        "sectionsLinked": 199,
+        "sections": 200
+      },
+      {
+        "parva": 8,
+        "adhyayas": 100,
+        "verses": 4921,
+        "emptyAdhyayas": [],
+        "missingNumbers": [
+          99
+        ],
+        "sectionsLinked": 87,
+        "sections": 96
+      },
+      {
+        "parva": 9,
+        "adhyayas": 66,
+        "verses": 3663,
+        "emptyAdhyayas": [],
+        "missingNumbers": [],
+        "sectionsLinked": 64,
+        "sections": 65
+      },
+      {
+        "parva": 10,
+        "adhyayas": 18,
+        "verses": 816,
+        "emptyAdhyayas": [],
+        "missingNumbers": [],
+        "sectionsLinked": 18,
+        "sections": 18
+      },
+      {
+        "parva": 11,
+        "adhyayas": 27,
+        "verses": 802,
+        "emptyAdhyayas": [],
+        "missingNumbers": [],
+        "sectionsLinked": 26,
+        "sections": 27
+      },
+      {
+        "parva": 12,
+        "adhyayas": 372,
+        "verses": 14358,
+        "emptyAdhyayas": [
+          290
+        ],
+        "missingNumbers": [
+          188,
+          190,
+          227
+        ],
+        "sectionsLinked": 354,
+        "sections": 363
+      },
+      {
+        "parva": 13,
+        "adhyayas": 274,
+        "verses": 11092,
+        "emptyAdhyayas": [],
+        "missingNumbers": [],
+        "sectionsLinked": 168,
+        "sections": 168
+      },
+      {
+        "parva": 14,
+        "adhyayas": 118,
+        "verses": 4542,
+        "emptyAdhyayas": [],
+        "missingNumbers": [],
+        "sectionsLinked": 91,
+        "sections": 92
+      },
+      {
+        "parva": 15,
+        "adhyayas": 41,
+        "verses": 1098,
+        "emptyAdhyayas": [],
+        "missingNumbers": [],
+        "sectionsLinked": 39,
+        "sections": 39
+      },
+      {
+        "parva": 16,
+        "adhyayas": 9,
+        "verses": 301,
+        "emptyAdhyayas": [],
+        "missingNumbers": [],
+        "sectionsLinked": 8,
+        "sections": 8
+      },
+      {
+        "parva": 17,
+        "adhyayas": 3,
+        "verses": 111,
+        "emptyAdhyayas": [],
+        "missingNumbers": [],
+        "sectionsLinked": 3,
+        "sections": 3
+      },
+      {
+        "parva": 18,
+        "adhyayas": 6,
+        "verses": 337,
+        "emptyAdhyayas": [],
+        "missingNumbers": [],
+        "sectionsLinked": 6,
+        "sections": 6
+      }
+    ]
+  }
+}
